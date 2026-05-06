@@ -1,17 +1,13 @@
-# cv_uts_muamar_411212054
+# UTS Mobile Lanjut - Muamar
 
-A new Flutter project.
+Nama: Muamar
+NIM: 411212054
+Kelas: Senin (19:30)
 
-## Getting Started
+Tugas bikin aplikasi CV pake Flutter buat UTS. 
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Daftar yang dikerjain:
+- Halaman depan (Profil singkat)
+- Halaman detail (Pake navigasi Navigator.push)
+- Layout pake ListView biar bisa di-scroll dan gak error pas dibuka di HP
+- Styling pake Card, CircleAvatar, sama Chips buat skill
